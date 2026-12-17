@@ -1,0 +1,6 @@
+Local cross-checking of two smaller models reduces institutional risk by mitigating the concentration of failure points in a single, large model. However, this approach does not eliminate the risk of shared blind spots from overlapping training data. The advantage of local cross-checking is most pronounced when the models are trained on distinct, non-overlapping data sets, such as data from different regions or industries. In this scenario, the models can detect and correct for each other's errors, reducing the likelihood of catastrophic failures. Measurable indicators of local cross-checking's advantage include:
+
+* A 20% reduction in model drift over 90 days, as measured by the standard deviation of model weights.
+* A 15% decrease in the frequency of framing bias errors, as measured by the proportion of incorrect predictions.
+
+These indicators can be falsified by introducing deliberate data drift or bias into the training data, demonstrating that local cross-checking is not a panacea for institutional risk.
