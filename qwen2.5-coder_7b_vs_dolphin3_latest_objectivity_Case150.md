@@ -1,0 +1,8 @@
+Open-weight local models do not reduce institutional risk; they merely shift it. Cloud APIs concentrate outage, pricing, policy-drift, and subpoena exposure in a few vendors, creating a single point of failure. Self-hosting fixes third-party dependency but introduces silent quant degradation, stale weights, hardware faults, weak audit trails, and operators who trust confident output because it ran inside their own walls.
+
+Comparing a mid-sized organization running a single strong cloud model against one running two smaller local models that cross-check each other reveals that neither "sovereign AI guarantees privacy" nor "frontier scale beats everything" holds true. The three primary failure modes—wrong facts, framing bias, and broken workflow plumbing—are interconnected. Fixing one often worsens another. Extra critique loops catch framing errors while inventing new wording drift or stalling delivery.
+
+Local cross-checking beats a bigger single model when the models have distinct training data, reducing shared blind spots. However, it just launders shared blind spots from overlapping training data when the models are too similar. Over 90 days, two measurable indicators that would falsify local cross-checking's advantage without changing hardware are:
+
+1. **Consistent Outage Rate**: If the local models exhibit a consistent outage rate that matches or exceeds the cloud model, it suggests that the cross-checking does not improve reliability.
+2. **Audit Trail Integrity**: If the audit trails of the local models are as weak or weaker than the cloud model, it indicates that the cross-checking does not enhance transparency or accountability.
